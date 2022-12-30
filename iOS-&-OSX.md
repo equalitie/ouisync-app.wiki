@@ -1,0 +1,1 @@
+[UIActivityItemProvider](https://developer.apple.com/documentation/uikit/uiactivityitemprovider)
