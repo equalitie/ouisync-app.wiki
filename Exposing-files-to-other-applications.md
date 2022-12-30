@@ -6,6 +6,6 @@ We're using `AbstractFileProvider` ([here](https://github.com/equalitie/ouisync-
 One suggestion was to use [UIActivityItemProvider](https://developer.apple.com/documentation/uikit/uiactivityitemprovider) to provide a
 [Pipe](https://developer.apple.com/documentation/foundation/pipe) object. I haven't yet found an example of how this could work, normally there are examples how the `UIActivityItemProvider` would provide a URI to a file that is to be downloaded, which is not what we want. Even if possible, `Pipe` isn't the ideal object as it doesn't support seeking nor writing. Perhaps there is another object for that?
 
-https://www.idownloadblog.com/2019/04/24/macos-10-15-file-provider-extenson/
+[This page](https://www.idownloadblog.com/2019/04/24/macos-10-15-file-provider-extenson/) mentions "The Document Provider" and "The File Provider" extensions.
 
 In [this video 1m:12s](https://developer.apple.com/videos/play/wwdc2021/10182/) they mention apple is deprecating FUSE.
