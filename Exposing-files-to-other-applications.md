@@ -5,3 +5,5 @@ We're using `AbstractFileProvider` ([here](https://github.com/equalitie/ouisync-
 # iOS
 [UIActivityItemProvider](https://developer.apple.com/documentation/uikit/uiactivityitemprovider)
 [Pipe](https://developer.apple.com/documentation/foundation/pipe)
+
+https://www.idownloadblog.com/2019/04/24/macos-10-15-file-provider-extenson/
