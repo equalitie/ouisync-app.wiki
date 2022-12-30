@@ -7,3 +7,5 @@ We're using `AbstractFileProvider` ([here](https://github.com/equalitie/ouisync-
 [Pipe](https://developer.apple.com/documentation/foundation/pipe)
 
 https://www.idownloadblog.com/2019/04/24/macos-10-15-file-provider-extenson/
+
+In [this video 1m:12s](https://developer.apple.com/videos/play/wwdc2021/10182/) they mention apple is deprecating FUSE.
