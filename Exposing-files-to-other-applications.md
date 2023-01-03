@@ -13,3 +13,7 @@ One suggestion was to use [UIActivityItemProvider](https://developer.apple.com/d
 There is a Nextcloud iOS app that [uses the NSFileProviderExtension](https://github.com/nextcloud/ios/blob/master/File%20Provider%20Extension/FileProviderExtension.swift).
 
 In [this video 1m:12s](https://developer.apple.com/videos/play/wwdc2021/10182/) they mention apple is deprecating FUSE.
+
+# Windows
+
+[Shell Namespace Extensions](https://learn.microsoft.com/en-us/windows/win32/shell/nse-works?redirectedfrom=MSDN) look interesting.
