@@ -2,6 +2,8 @@
 
 We're using `AbstractFileProvider` ([here](https://github.com/equalitie/ouisync-plugin/blob/master/android/src/main/kotlin/ie/equalit/ouisync_plugin/PipeProvider.kt)) which returns `ParcelFileDescriptor`. Depending on the Android version and whether the file size is known, the `ParcelFileDescriptor` is either a pipe created with `ParcelFileDescriptor.createPipe()` or an object that supports seeking which is created using `StorageManager.openProxyFileDescriptor`.
 
+TODO: Implement [Storage Access Framework (SAF)](https://developer.android.com/guide/topics/providers/document-provider)
+
 # iOS
 One suggestion was to use [UIActivityItemProvider](https://developer.apple.com/documentation/uikit/uiactivityitemprovider) to provide a
 [Pipe](https://developer.apple.com/documentation/foundation/pipe) object. I haven't yet found an example of how this could work, normally there are examples how the `UIActivityItemProvider` would provide a URI to a file that is to be downloaded, which is not what we want. Even if possible, `Pipe` isn't the ideal object as it doesn't support seeking nor writing. Perhaps there is another object for that?
