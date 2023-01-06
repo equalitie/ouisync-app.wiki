@@ -21,12 +21,42 @@ If I tap padlock here
 
 ![Screenshot 2023-01-06 at 10 29 53](https://user-images.githubusercontent.com/121942562/210972402-83d985c6-62ec-4bb4-af64-8138ffce6ad9.png)
 
-I see the word 'blind' under my repo1 name.  But what does that mean? Maybe another i button with explanatory dialogue box?
+I see the word 'blind' under my repo1 name.  But what does that mean? Maybe another i button with explanatory dialogue box?... Initially I didn't notice the explanations under these three options.  
+
+![Screenshot 2023-01-06 at 11 25 35](https://user-images.githubusercontent.com/121942562/210986886-f0f9fabd-06fb-4e23-a70c-921c46c84c8d.png)
+![Screenshot 2023-01-06 at 11 25 56](https://user-images.githubusercontent.com/121942562/210986893-cbda6873-0f68-4633-a24c-8eb3bdf5b776.png)
+![Screenshot 2023-01-06 at 11 26 14](https://user-images.githubusercontent.com/121942562/210986895-045289d8-1035-49e5-b1a3-7698e2b5451a.png)
+
 
 * If the repo1 permissions are set to blind and I click on share... the 'blind' option should be selected by default?  But it is not.  The user has to select it again as no option is selected by default here .  
 
 ![Screenshot 2023-01-06 at 10 54 05](https://user-images.githubusercontent.com/121942562/210976655-c52524f8-967e-492f-8171-b63a45d5b3b5.png)
 
+* I select blind. Then I want to copy the link.  I tap on copy.. but no feedback to the user - has the copy been done?  Not done?  
+* ON the other hand if I tap on share here 
+
+![Screenshot 2023-01-06 at 11 11 05](https://user-images.githubusercontent.com/121942562/210979622-c1d4dbe8-0831-45d1-a0ca-5dc6ac6a64db.png)
+
+Then I get this screen
+
+![Screenshot 2023-01-06 at 11 12 01](https://user-images.githubusercontent.com/121942562/210980102-77d02cc3-a6f6-47d5-acfb-839d00181844.png)
+
+And if I tap the copy here, 
+
+![Screenshot 2023-01-06 at 11 12 43](https://user-images.githubusercontent.com/121942562/210980306-d9cb147a-c6c7-4d75-811b-0283d3995dae.png)
+
+I get a little confirmation message 'copied'
+
+![Screenshot 2023-01-06 at 11 13 37](https://user-images.githubusercontent.com/121942562/210980759-bd922c19-c7e3-4b88-8365-ea81fb8e2d62.png)
+
+Maybe it is not my place to ask this - but still... is it necessary to have the Copy option here?  because in the previous screen, the user already decided that they wanted to share link, and not copy link?
+If copy link is going to be avaiable in both of these screens/fragments, then the confirmation message 'copied' needs to be the same in both places? 
+* My repo1 is 'blind'.   
+![Screenshot 2023-01-06 at 11 20 34](https://user-images.githubusercontent.com/121942562/210983959-703c5742-2ad0-410f-bbd7-b36e37df9708.png)
+I select it in this screen, and then I see this 
+![Screenshot 2023-01-06 at 11 21 45](https://user-images.githubusercontent.com/121942562/210984534-0836e9ee-2c54-4649-b762-32d3153d8f96.png)
+
+Is it blind or locked?  Does blind = Locked?  It may be better to use the same words when we mean the same things?  Otherwise - possibly confusing? 
 
 * If I create a folder within a repo and want to add a file, then what would be nice is to be able to go to camera from there and take a picture, which autmatically gets added to this folder/repo?
 
