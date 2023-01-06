@@ -51,12 +51,24 @@ I get a little confirmation message 'copied'
 
 Maybe it is not my place to ask this - but still... is it necessary to have the Copy option here?  because in the previous screen, the user already decided that they wanted to share link, and not copy link?
 If copy link is going to be avaiable in both of these screens/fragments, then the confirmation message 'copied' needs to be the same in both places? 
+
+* Also - what does it mean Direct Share Not Available?
 * My repo1 is 'blind'.   
 ![Screenshot 2023-01-06 at 11 20 34](https://user-images.githubusercontent.com/121942562/210983959-703c5742-2ad0-410f-bbd7-b36e37df9708.png)
 I select it in this screen, and then I see this 
 ![Screenshot 2023-01-06 at 11 21 45](https://user-images.githubusercontent.com/121942562/210984534-0836e9ee-2c54-4649-b762-32d3153d8f96.png)
 
 Is it blind or locked?  Does blind = Locked?  It may be better to use the same words when we mean the same things?  Otherwise - possibly confusing? 
+
+* If I want to share and I select ouisync here 
+![Screenshot 2023-01-06 at 11 32 57](https://user-images.githubusercontent.com/121942562/210989788-033e1e59-2ff6-4240-9fc2-f143bf049f62.png)
+
+I see this popup... is that correct in this context?  Is that a message I should see when I want to share the link via ouisync?
+
+![Screenshot 2023-01-06 at 11 33 46](https://user-images.githubusercontent.com/121942562/210990285-cc06fedb-4dcf-4913-ade4-a9538c35e0fc.png)
+  
+
+
 
 * If I create a folder within a repo and want to add a file, then what would be nice is to be able to go to camera from there and take a picture, which autmatically gets added to this folder/repo?
 
