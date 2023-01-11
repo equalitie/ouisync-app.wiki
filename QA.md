@@ -23,7 +23,7 @@ If I tap padlock here
 
 ![Screenshot 2023-01-06 at 10 29 53](https://user-images.githubusercontent.com/121942562/210972402-83d985c6-62ec-4bb4-af64-8138ffce6ad9.png)
 
-I see the word 'blind' under my repo1 name.  But what does that mean? Maybe another i button with explanatory dialogue box?... Initially I didn't notice the explanations under these three options.  
+I see the word 'blind' under my repo1 name.  But what does that mean? Maybe another i button with explanatory dialogue box?... Initially I didn't notice the explanations under these three options. (so draw user's attention to those in the User Manual) 
 
 ![Screenshot 2023-01-06 at 11 25 35](https://user-images.githubusercontent.com/121942562/210986886-f0f9fabd-06fb-4e23-a70c-921c46c84c8d.png)
 ![Screenshot 2023-01-06 at 11 25 56](https://user-images.githubusercontent.com/121942562/210986893-cbda6873-0f68-4633-a24c-8eb3bdf5b776.png)
