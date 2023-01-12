@@ -12,6 +12,9 @@ The language used seems to be inconsistent.  Is folder the same as repository? O
 
 * But as the first time user - I don't know why I should create a repo at all.  What is it for?  Why do I want one?  Or maybe I don't? What can I do with it that I cannot do without it? Some user onboarding here maybe, some i buttons that open the informaiton screen/dialogue? Also this is something to add to the future User Manual
 
+* If I kill the app, then restart it, the repository is locked.  To unlock it, user needs to enter the password = OK
+* But if I run the app in th ebackground, and bring another app in the foreground, the repo does not lock itself. = OK
+
 * Then I tap on the 
 ![Screenshot 2023-01-06 at 10 27 44](https://user-images.githubusercontent.com/121942562/210972059-ce05145d-5fb6-4399-8784-20c6b4c2a076.png)
 
