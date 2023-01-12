@@ -81,7 +81,7 @@ is called a Share screen and looks like this
 * When sharing nearby, it seems necessary to put the two devices right next to each other, otherwise they do not 'see' each other.  What is used for nearby services, whether Blutooth or NFS or another service  - the android decides automatically based on the data that the sharing device wishes to share. 
 * once the devices see each other, the sending device needs to tap on the discovered device
 * this will give rise to a notification on the receiving device, which when tapped will open this screen. 
-![Screenshot_20230112_115021](https://user-images.githubusercontent.com/121942562/212056497-a591b83f-1e48-472a-ae7d-e3104555ec9b.png)
+SCREENSHOT OF THE ACCEPT;;; tbc
 
 
 
