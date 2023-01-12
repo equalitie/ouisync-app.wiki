@@ -22,7 +22,7 @@ I see the fragment at the bottom of the screen which allows for the user to set 
 
 ![Screenshot 2023-01-06 at 10 29 01](https://user-images.githubusercontent.com/121942562/210972227-89efee2b-1e2e-4ea5-8284-18268f442906.png)
 
-## Setting levels of access privileges for a Respository
+## Setting levels of access privileges for a Repository
 If I tap padlock here
 
 ![Screenshot 2023-01-06 at 10 29 53](https://user-images.githubusercontent.com/121942562/210972402-83d985c6-62ec-4bb4-af64-8138ffce6ad9.png)
@@ -38,9 +38,9 @@ I see the word 'blind' under my repo1 name.  But what does that mean? Maybe anot
 
 ![Screenshot 2023-01-06 at 10 54 05](https://user-images.githubusercontent.com/121942562/210976655-c52524f8-967e-492f-8171-b63a45d5b3b5.png)
 
-## Sharing the repository token
+## Sharing the repository token link
 
-### Sharing by copying the link 
+### Sharing by copying the link = OK
 * After I select the right level of access, I want to copy the link.  I tap on copy.. at the bottom of the screen I see a message "Repository link copied to the clipboard" 
 
 * ON the other hand if I tap on share here 
@@ -69,7 +69,22 @@ If copy link is going to be avaiable in both of these screens/fragments, then th
 ![Screenshot 2023-01-12 at 12 06 19](https://user-images.githubusercontent.com/121942562/212050991-8d01cf7e-1512-4040-b3c4-61660ffdda6a.png)
 [User Manual] here again, we may have an inconsistency of terms used: The text above this box says Add a repository using a token link and in the box itself it says Repository link.  The word token seems to be introduced here, and the user may or may not know what is meant by Token?  
 
-* Past the link in the Repository link on the receiving device, and tap Add repository button.  This creates the repository on the receiving device. 
+* Paste the link in the Repository link on the receiving device, and tap Add repository button.  This creates the repository on the receiving device. = OK
+* If the user pastes the wrong thing in this box, there is an error message in red letter askign them to paste the correct link.  = OK
+
+## Sharing via nearby services
+* The screen that opens after tapping on 'share' button here
+![Screenshot 2023-01-12 at 12 21 33](https://user-images.githubusercontent.com/121942562/212054033-f01304e4-1ed5-414e-ad7f-311c519bca68.png)
+is called a Share screen and looks like this 
+![Screenshot 2023-01-12 at 12 24 03](https://user-images.githubusercontent.com/121942562/212054542-88ab0ce0-1388-4514-8d92-16eaffeea06b.png)
+* From here the user can copy the link and open one of the applications shown in the bottom bar of the screen and then proceed to paste in the usual way,or they can share nearby. 
+* When sharing nearby, it seems necessary to put the two devices right next to each other, otherwise they do not 'see' each other.  What is used for nearby services, whether Blutooth or NFS or another service  - the android decides automatically based on the data that the sharing device wishes to share. 
+* once the devices see each other, the sending device needs to tap on the discovered device
+* this will give rise to a notification on the receiving device, which when tapped will open this screen. 
+![Screenshot_20230112_115021](https://user-images.githubusercontent.com/121942562/212056497-a591b83f-1e48-472a-ae7d-e3104555ec9b.png)
+
+
+
 
 
 
