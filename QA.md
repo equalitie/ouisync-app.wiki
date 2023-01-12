@@ -13,12 +13,12 @@ The language used seems to be inconsistent.  Is folder the same as repository? O
 * But as the first time user - I don't know why I should create a repo at all.  What is it for?  Why do I want one?  Or maybe I don't? What can I do with it that I cannot do without it? Some user onboarding here maybe, some i buttons that open the informaiton screen/dialogue? Also this is something to add to the future User Manual
 
 * If I kill the app, then restart it, the repository is locked.  To unlock it, user needs to enter the password = OK
-* But if I run the app in th ebackground, and bring another app in the foreground, the repo does not lock itself. = OK
+* But if I run the app in the background, and bring another app in the foreground, when I return to the ouisync app in the foreground the repo is not locked = OK
 
-* Then I tap on the 
+* Then I tap on the repo name at the top of the page 
 ![Screenshot 2023-01-06 at 10 27 44](https://user-images.githubusercontent.com/121942562/210972059-ce05145d-5fb6-4399-8784-20c6b4c2a076.png)
 
-I see this at the bottom of the screen
+I see the fragment at the bottom of the screen which allows for the user to set the permissions to the repo: blind, read or write.
 
 ![Screenshot 2023-01-06 at 10 29 01](https://user-images.githubusercontent.com/121942562/210972227-89efee2b-1e2e-4ea5-8284-18268f442906.png)
 
@@ -37,7 +37,7 @@ I see the word 'blind' under my repo1 name.  But what does that mean? Maybe anot
 
 ![Screenshot 2023-01-06 at 10 54 05](https://user-images.githubusercontent.com/121942562/210976655-c52524f8-967e-492f-8171-b63a45d5b3b5.png)
 
-* I select blind. Then I want to copy the link.  I tap on copy.. but no feedback to the user - has the copy been done?  Not done?  
+* I select blind. Then I want to copy the link.  I tap on copy.. at the bottom of the screed I see a message "Copied to the clipboard" 
 * ON the other hand if I tap on share here 
 
 ![Screenshot 2023-01-06 at 11 11 05](https://user-images.githubusercontent.com/121942562/210979622-c1d4dbe8-0831-45d1-a0ca-5dc6ac6a64db.png)
