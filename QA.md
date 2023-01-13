@@ -38,6 +38,13 @@ this might be a bit unintuitive, but that will might be subjective so usability 
 ![Screenshot 2023-01-13 at 11 24 56](https://user-images.githubusercontent.com/121942562/212297533-d8216af5-a3ed-459b-8e10-e971539d3f8e.png)
 - when the passwords match, the user needs to tap on Create to create the new repo. = OK
 
+## Locking the Repositories 
+- to identify when they lock themselves up and when not? 
+- app in background - doesn't seem to lock the repos
+
+
+
+
 
 
 
