@@ -78,10 +78,14 @@ If copy link is going to be avaiable in both of these screens/fragments, then th
 is called a Share screen and looks like this 
 ![Screenshot 2023-01-12 at 12 24 03](https://user-images.githubusercontent.com/121942562/212054542-88ab0ce0-1388-4514-8d92-16eaffeea06b.png)
 * From here the user can copy the link and open one of the applications shown in the bottom bar of the screen and then proceed to paste in the usual way,or they can share nearby. 
-* When sharing nearby, it seems necessary to put the two devices right next to each other, otherwise they do not 'see' each other.  What is used for nearby services, whether Blutooth or NFS or another service  - the android decides automatically based on the data that the sharing device wishes to share. 
+* When sharing nearby, it seems necessary to put the two devices right next to each other, otherwise they do not 'see' each other.  What is used for nearby services, whether Blutooth, Bluetooth LowEnergy, NFC or another service  - the android decides automatically based on the data that the sharing device wishes to share and/or based on user's choices within the Nearby Share device setting. 
 * once the devices see each other, the sending device needs to tap on the discovered device
 * this will give rise to a notification on the receiving device, which when tapped will open this screen. 
+![Screenshot_20230112_114101](https://user-images.githubusercontent.com/121942562/212267889-d1a00ee0-5dea-43a4-b6ba-23ea8deb1f67.png)
+
 SCREENSHOT OF THE ACCEPT;;; tbc
+![Screenshot_20230112_115021](https://user-images.githubusercontent.com/121942562/212267814-3c2c6e5b-f362-480f-b909-edeb0f7f26a0.png)
+
 
 
 
