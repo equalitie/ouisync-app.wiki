@@ -14,18 +14,25 @@ The language used seems to be inconsistent.  Is folder the same as repository? O
 
 ## Create Repository
 - The user first needs to tap on the top 'address bar'
+
 ![Screenshot 2023-01-13 at 11 06 48](https://user-images.githubusercontent.com/121942562/212293772-e71a4e1d-dd38-4a55-8e47-9aa90c9c86d9.png)
-this might be a bt unintuitive, but that will might be subjective so usability tests will confirm or otherwise. 
+
+this might be a bit unintuitive, but that will might be subjective so usability tests will confirm or otherwise. 
 - Then User needs to tap on  + Create new repository button on this screen
+
 ![Screenshot 2023-01-13 at 11 06 07](https://user-images.githubusercontent.com/121942562/212294024-64b66922-907e-4f5c-a8aa-1d49df316494.png)
+
 - The next step is to name the repository and create a password for it. 
+
 ![Screenshot 2023-01-13 at 11 09 10](https://user-images.githubusercontent.com/121942562/212294298-5019f18f-6c12-4853-b1a5-a6f480937fef.png)
+
 ### Generated password
 - The setting for 'generated password' is checked by default.
 - However the user is not informed that they need to keep this generated password somewhere safe.   It would benice to inform them?  [FEATURE REQUEST]
 - When the user wants to reopen a repo, they need to retype this generated password, which if they have not kept it soemwhere safe they will not be able to do. 
 ### User set password
 - User can switch the setting generate password OFF and then they can set their own passwords. 
+
 ![Screenshot 2023-01-13 at 11 23 38](https://user-images.githubusercontent.com/121942562/212297273-3a7dcd84-384c-4c0e-a7fd-9d7753b3bfb1.png)
 - the passwords have to match otherwise, there is a little error message = OK
 ![Screenshot 2023-01-13 at 11 24 56](https://user-images.githubusercontent.com/121942562/212297533-d8216af5-a3ed-459b-8e10-e971539d3f8e.png)
