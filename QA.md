@@ -12,6 +12,28 @@ The language used seems to be inconsistent.  Is folder the same as repository? O
 
 * But as the first time user - I don't know why I should create a repo at all.  What is it for?  Why do I want one?  Or maybe I don't? What can I do with it that I cannot do without it? Some user onboarding here maybe, some i buttons that open the informaiton screen/dialogue? Also this is something to add to the future User Manual
 
+## Create Repository
+- The user first needs to tap on the top 'address bar'
+![Screenshot 2023-01-13 at 11 06 48](https://user-images.githubusercontent.com/121942562/212293772-e71a4e1d-dd38-4a55-8e47-9aa90c9c86d9.png)
+this might be a bt unintuitive, but that will might be subjective so usability tests will confirm or otherwise. 
+- Then User needs to tap on  + Create new repository button on this screen
+![Screenshot 2023-01-13 at 11 06 07](https://user-images.githubusercontent.com/121942562/212294024-64b66922-907e-4f5c-a8aa-1d49df316494.png)
+- The next step is to name the repository and create a password for it. 
+![Screenshot 2023-01-13 at 11 09 10](https://user-images.githubusercontent.com/121942562/212294298-5019f18f-6c12-4853-b1a5-a6f480937fef.png)
+### Generated password
+- The setting for 'generated password' is checked by default.
+- However the user is not informed that they need to keep this generated password somewhere safe.   It would benice to inform them?  [FEATURE REQUEST]
+- When the user wants to reopen a repo, they need to retype this generated password, which if they have not kept it soemwhere safe they will not be able to do. 
+### User set password
+- User can switch the setting generate password OFF and then they can set their own passwords. 
+![Screenshot 2023-01-13 at 11 23 38](https://user-images.githubusercontent.com/121942562/212297273-3a7dcd84-384c-4c0e-a7fd-9d7753b3bfb1.png)
+- the passwords have to match otherwise, there is a little error message = OK
+![Screenshot 2023-01-13 at 11 24 56](https://user-images.githubusercontent.com/121942562/212297533-d8216af5-a3ed-459b-8e10-e971539d3f8e.png)
+- when the passwords match, the user needs to tap on Create to create the new repo. = OK
+
+
+
+
 * If I kill the app, then restart it, the repository is locked.  To unlock it, user needs to enter the password = OK
 * But if I run the app in the background, and bring another app in the foreground, when I return to the ouisync app in the foreground the repo is not locked = OK
 
@@ -81,10 +103,16 @@ is called a Share screen and looks like this
 * When sharing nearby, it seems necessary to put the two devices right next to each other, otherwise they do not 'see' each other.  What is used for nearby services, whether Blutooth, Bluetooth LowEnergy, NFC or another service  - the android decides automatically based on the data that the sharing device wishes to share and/or based on user's choices within the Nearby Share device setting. 
 * once the devices see each other, the sending device needs to tap on the discovered device
 * this will give rise to a notification on the receiving device, which when tapped will open this screen. 
-![Screenshot_20230112_114101](https://user-images.githubusercontent.com/121942562/212267889-d1a00ee0-5dea-43a4-b6ba-23ea8deb1f67.png)
+![Screenshot 2023-01-13 at 08 58 06](https://user-images.githubusercontent.com/121942562/212268548-5f2ef7b3-d552-4ecb-b428-dc1e2268e7ee.png)
+After accepting, the user will see a screen with a 'copy' button and 'open' button. 
+![Screenshot 2023-01-13 at 08 58 27](https://user-images.githubusercontent.com/121942562/212275586-490ac5af-d7e1-4054-b9a1-ca42d4b9e40b.png)
+The 'open' lead to the Ouisync page, and the 'Copy' will copy a link which can be pasted in the ouisync on the receiving device and that will create a new repo on that device which will be an identical copy of the repo on the sending device. 
 
-SCREENSHOT OF THE ACCEPT;;; tbc
-![Screenshot_20230112_115021](https://user-images.githubusercontent.com/121942562/212267814-3c2c6e5b-f362-480f-b909-edeb0f7f26a0.png)
+### Verify that the repo on the receiving device has the same access level as on the sending device
+
+
+
+
 
 
 
@@ -118,6 +146,10 @@ I see this popup... is that correct in this context?  Is that a message I should
 ![Screenshot 2023-01-09 at 11 43 42](https://user-images.githubusercontent.com/121942562/211290415-d78341f6-e72a-4696-bc01-0638a9f7b1c7.png)
 
 this message to the user is not clear... it should be something like 'preview is not available for this file type'... 
+
+
+# Battery Optimisation
+On first launch of ouisync, the user is asked to give the app permission to run in the background. The user can tap Allow or Deny 
 
 
 
