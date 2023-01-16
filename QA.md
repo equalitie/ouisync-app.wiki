@@ -28,7 +28,7 @@ this might be a bit unintuitive, but that will might be subjective so usability 
 
 ### Generated password
 - The setting for 'generated password' is checked by default.
-- However the user is not informed that they need to keep this generated password somewhere safe.   It would benice to inform them?  [FEATURE REQUEST]
+- However the user is not informed that they need to keep this generated password somewhere safe.   It would be nice to inform them?  [FEATURE REQUEST]
 - When the user wants to reopen a repo, they need to retype this generated password, which if they have not kept it soemwhere safe they will not be able to do. 
 ### User set password
 - User can switch the setting generate password OFF and then they can set their own passwords. 
