@@ -26,11 +26,14 @@ this might be a bit unintuitive, but that will might be subjective so usability 
 
 ![Screenshot 2023-01-13 at 11 09 10](https://user-images.githubusercontent.com/121942562/212294298-5019f18f-6c12-4853-b1a5-a6f480937fef.png)
 
-### Generated password
+### Generated password without biometrics having been set up on device
 - The setting for 'generated password' is checked by default.
-- However the user is not informed that they need to keep this generated password somewhere safe.   It would be nice to inform them?  [FEATURE REQUEST]
-- When the user wants to reopen a repo, they need to retype this generated password, which if they have not kept it soemwhere safe they will not be able to do. 
-### User set password
+- However the user is not informed that they need to keep this generated password somewhere safe.   It would be nice to inform them?  [FEATURE REQUEST] ticket #169 ?  
+- [FEATURE REQUEST] There is also the question of the user possibly mistaking the characters like capital i for small l, 0 and O, 
+ discussed in the call today 18 Jan 2023
+- [FEATURE REQUEST] 18 Jan 2023 And a field needs to be added for user to retype this generated password.  
+- When the user wants to reopen a repo, they need to retype this generated password, which if they have not kept it somewhere safe they will not be able to do. 
+### No biometrics are set up on device and User sets password
 - User can switch the setting generate password OFF and then they can set their own passwords. 
 
 ![Screenshot 2023-01-13 at 11 23 38](https://user-images.githubusercontent.com/121942562/212297273-3a7dcd84-384c-4c0e-a7fd-9d7753b3bfb1.png)
@@ -42,13 +45,24 @@ this might be a bit unintuitive, but that will might be subjective so usability 
 - to identify when they lock themselves up and when not? 
 - app in background - doesn't seem to lock the repos
 
+## Unlocking repositories
+### Unlocking repositories, no biometrics are set up on device, generated password
 
 
+### Unlocking repositories, no biometrics are set up on device, user set password
 
 
+### Unlocking repositories, fingerprint set up on device, generated password
 
 
-* If I kill the app, then restart it, the repository is locked.  To unlock it, user needs to enter the password = OK
+### Unlocking repositories, fingerprint set up on device, user set password
+
+### Unlocking repositories, fingerprint removed from device, generated password
+ticket https://github.com/equalitie/ouisync-app/issues/173
+
+### Unlocking repositories, fingerprint removed device, user set password
+
+If I kill the app, then restart it, the repository is locked.  To unlock it, user needs to enter the password = OK
 * But if I run the app in the background, and bring another app in the foreground, when I return to the ouisync app in the foreground the repo is not locked = OK
 
 * Then I tap on the repo name at the top of the page 
