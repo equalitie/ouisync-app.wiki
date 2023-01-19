@@ -55,6 +55,7 @@ Question in MM - is this correct?  https://mattermost.equalit.ie/equalitie/pl/ou
 - If I set up just one fingerprint in the phone settings, then it seems OK, but there is a question... should the message to the user be a bit clearer? If so... what could be a better message? https://mattermost.equalit.ie/equalitie/pl/jctwxrtsgbyp5koan17ayce7ue
 
 - If I set up multiple fingerprints, when creating a repo, I can use any.  However, when I lock a repo, I am also able to use any fingerprint, not just the one I used when creating a repo.  Is this correct? https://mattermost.equalit.ie/equalitie/pl/upxizhiambnpfgwworg1eu44sw
+This is correct.  It is handled by Android and both fingerprints are accepted. 
 
 ## Locking the Repositories 
 - to identify when they lock themselves up and when not? 
