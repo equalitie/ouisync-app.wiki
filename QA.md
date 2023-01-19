@@ -41,6 +41,21 @@ this might be a bit unintuitive, but that will might be subjective so usability 
 ![Screenshot 2023-01-13 at 11 24 56](https://user-images.githubusercontent.com/121942562/212297533-d8216af5-a3ed-459b-8e10-e971539d3f8e.png)
 - when the passwords match, the user needs to tap on Create to create the new repo. = OK
 
+### Biometrics set up
+The phones (that I have) offer two options for setting up the biometrics: 
+- fingerprint
+- face recognition
+**Face recognition **
+Today, 19/01/2023 using the build 5d709c5d, when I create a new repo, and I have face recognition set up (which is one type of biometrics), I am not given the option to secure using biometrics here 
+![Screenshot 2023-01-19 at 11 47 48](https://user-images.githubusercontent.com/121942562/213428823-272f8124-1bac-4ce6-b9d5-04c252016c8a.png)
+
+Question in MM - is this correct?  https://mattermost.equalit.ie/equalitie/pl/ouf1dfgukigbxd5pge3q71upgw
+
+**Fingerprint**
+- If I set up just one fingerprint in the phone settings, then it seems OK, but there is a question... should the message to the user be a bit clearer? If so... what could be a better message? https://mattermost.equalit.ie/equalitie/pl/jctwxrtsgbyp5koan17ayce7ue
+
+- If I set up multiple fingerprints, when creating a repo, I can use any.  However, when I lock a repo, I am also able to use any fingerprint, not just the one I used when creating a repo.  Is this correct? https://mattermost.equalit.ie/equalitie/pl/upxizhiambnpfgwworg1eu44sw
+
 ## Locking the Repositories 
 - to identify when they lock themselves up and when not? 
 - app in background - doesn't seem to lock the repos
@@ -56,6 +71,16 @@ this might be a bit unintuitive, but that will might be subjective so usability 
 
 
 ### Unlocking repositories, fingerprint set up on device, user set password
+
+### Unlocking repositories, multiple fingerprints set up on device, user set password
+In this case, if I use fingerprint 1 to create a repo, should I be able to unlock the repo only using that fingerprint? 
+At the moment (19/01/2023)5d709c5d, I seem to be able to unlock a repo with either of the two fingerprints I have set up.  
+https://mattermost.equalit.ie/equalitie/pl/upxizhiambnpfgwworg1eu44sw
+
+### Unlocking repositories, face recognition set up on device, user set password
+
+
+
 
 ### Unlocking repositories, fingerprint removed from device, generated password
 ticket https://github.com/equalitie/ouisync-app/issues/173
