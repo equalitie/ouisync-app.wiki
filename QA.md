@@ -28,11 +28,11 @@ this might be a bit unintuitive, but that will might be subjective so usability 
 
 ### Generated password without biometrics having been set up on device
 - The setting for 'generated password' is checked by default.
-- However the user is not informed that they need to keep this generated password somewhere safe.   It would be nice to inform them?  [FEATURE REQUEST] ticket #169 ?  
+- The user is reminded that they need to keep the password somewhere safe.
 - [FEATURE REQUEST] There is also the question of the user possibly mistaking the characters like capital i for small l, 0 and O, 
- discussed in the call today 18 Jan 2023
-- [FEATURE REQUEST] 18 Jan 2023 And a field needs to be added for user to retype this generated password.  
-- When the user wants to reopen a repo, they need to retype this generated password, which if they have not kept it somewhere safe they will not be able to do. 
+ discussed in the call today 18 Jan 2023, #175
+- [FEATURE REQUEST] 18 Jan 2023 And a field needs to be added for user to retype this generated password. Ticket #174?   
+- When the user wants to reopen a repo, they need to retype this generated password, which if they have not kept it somewhere safe they will not be able to do. Also, it is a long password, so the user may find it frustrating having to type such a long password.  still to be decided.
 ### No biometrics are set up on device and User sets password
 - User can switch the setting generate password OFF and then they can set their own passwords. 
 
@@ -56,6 +56,9 @@ Question in MM - is this correct?  https://mattermost.equalit.ie/equalitie/pl/ou
 
 - If I set up multiple fingerprints, when creating a repo, I can use any.  However, when I lock a repo, I am also able to use any fingerprint, not just the one I used when creating a repo.  Is this correct? https://mattermost.equalit.ie/equalitie/pl/upxizhiambnpfgwworg1eu44sw
 This is correct.  It is handled by Android and both fingerprints are accepted. 
+
+**Biometrics set up initially, but then deleted.  
+- In this case, the user should be able to unlock the repos with just th epassword.  But... as things are today(20 Jan 23), when the user uses biometrics, the password associated with the biometircs is never seen by them, so they on't be able to unlock the repo that they secured using biometrics. In this case, the biometrics should be associated with the user set password, so that the user can see it, and use it to unlock the repos in case biometrics is disabled/deleted?  # TBD
 
 ## Add existing repository
 
