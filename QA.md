@@ -57,6 +57,34 @@ Question in MM - is this correct?  https://mattermost.equalit.ie/equalitie/pl/ou
 - If I set up multiple fingerprints, when creating a repo, I can use any.  However, when I lock a repo, I am also able to use any fingerprint, not just the one I used when creating a repo.  Is this correct? https://mattermost.equalit.ie/equalitie/pl/upxizhiambnpfgwworg1eu44sw
 This is correct.  It is handled by Android and both fingerprints are accepted. 
 
+## Add existing repository
+
+- if the device 1 user adds an existing repository from device 2, the device 2 canshare that repo with three different levels of access. 
+- blind
+- read
+- write
+
+### Add a Blind repository by scanning the QR code
+- when adding a blind repository the user is not given the opportunity to set up the password for it - which makes sense, as they cannot either read the contents or write to that repo, therefore they don't need the password. 
+https://github.com/equalitie/ouisync-app/issues/177
+- however, when the user taps on that repo, they see the 'repo is locked' screen. 
+![Screenshot 2023-01-20 at 10 41 30](https://user-images.githubusercontent.com/121942562/213669599-905f4d95-ef77-47ba-b95e-31d22c5f3ecf.png)
+- Tapping on unlock, the user is asked to enter the password (which they never set). 
+- This is intended behaviour - see MM https://mattermost.equalit.ie/equalitie/pl/nt7tocrhi78ejywgynx61ntiyo
+- the evice 1 user can only share this repo as 'blind' with other devices. = OK
+### Add a 'read' repository
+### Add a 'write'repository
+
+### Retrieve a blind repo from ouisync - Backup use case = OK
+- for this use case, the user needs to first generate a share token for the 'write' repo that they want to create a backup for.  They need to keep this share token, or link, safe, and the token is necessary for retrieving the back up. 
+- then the device 1 user can share the repo that they want to back up 'blind' with another device, that imports it as a 'blind' repo
+- the device 2 has neither read nor write permission for that repo
+- Then device 1 user, accidentally deleted the repo that they have backed up. 
+- To retrieve the backup, the device 1 user needs to go to 'Add ran existing repository'
+- and then paste the link that they kep safe in step 1 of this scenario in the provided field
+- then tap Add. 
+
+
 ## Locking the Repositories 
 - to identify when they lock themselves up and when not? 
 - app in background - doesn't seem to lock the repos
