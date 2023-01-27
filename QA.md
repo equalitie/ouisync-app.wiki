@@ -44,6 +44,9 @@ _**To group all the password related issues here, from all screens**_
 ### Change password for imported repo from repo settings > security
 ### Perform actions after changing password - lock, unlock, share, delete repo, edit it, move it, 
 
+Then the same for generated password
+Then the same for combination of generated and user set up?
+
 
 
 
