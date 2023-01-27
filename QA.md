@@ -25,6 +25,32 @@ this might be a bit unintuitive, but that will might be subjective so usability 
 - The next step is to name the repository and create a password for it. 
 
 ![Screenshot 2023-01-13 at 11 09 10](https://user-images.githubusercontent.com/121942562/212294298-5019f18f-6c12-4853-b1a5-a6f480937fef.png)
+_**To group all the password related issues here, from all screens**_
+
+### Create repo
+* User sets up and retypes password
+* user retypes the wrong password
+* password requirements?
+* user unlocks a locked own repository
+
+### Import an existing repo
+
+* User sets up and retypes password
+* user retypes the wrong password
+* password requirements?
+* user unlocks a locked imported repository
+
+### Change password for own repo from repo settings > security
+### Change password for imported repo from repo settings > security
+### Perform actions after changing password - lock, unlock, share, delete repo, edit it, move it, 
+
+
+
+
+
+
+
+
 
 ### Generated password without biometrics having been set up on device
 - The setting for 'generated password' is checked by default.
