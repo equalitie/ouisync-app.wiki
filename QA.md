@@ -106,7 +106,7 @@ https://github.com/equalitie/ouisync-app/issues/177
 - the evice 1 user can only share this repo as 'blind' with other devices. = OK
 ### Add a 'read' repository
 ### Add a 'write'repository
-
+## Backup use case
 ### Retrieve a blind repo from ouisync - Backup use case = OK
 - for this use case, the user needs to first generate a share token for the 'write' repo that they want to create a backup for.  They need to keep this share token, or link, safe, and the token is necessary for retrieving the back up. 
 - then the device 1 user can share the repo that they want to back up 'blind' with another device, that imports it as a 'blind' repo
@@ -115,6 +115,10 @@ https://github.com/equalitie/ouisync-app/issues/177
 - To retrieve the backup, the device 1 user needs to go to 'Add ran existing repository'
 - and then paste the link that they kep safe in step 1 of this scenario in the provided field
 - then tap Add. 
+### delete the 'master' repo, and see how that delete gets propagated.
+### delete the 'friends' repo, and see how that gets propagated. Friedn's repo can have write, read or blind permissions.
+### try to import the file with name that already exists.  This is because: a file that is in ouisync cannot currently be edited within the ouisync.  It can be edited within the Linux.. but not in Android.  So to edit a file - maybe a text file or something, and try to import it into the same repo, with the same name.  The idea bieng that the new version should overwrite the old version.  But... does it?  To test. 
+### Rename filesa nd folders within repos with different permissions.
 
 
 ## Locking the Repositories 
