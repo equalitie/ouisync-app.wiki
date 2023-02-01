@@ -121,10 +121,16 @@ https://github.com/equalitie/ouisync-app/issues/177
 ### try to import the file with name that already exists.  This is because: a file that is in ouisync cannot currently be edited within the ouisync.  It can be edited within the Linux.. but not in Android.  So to edit a file - maybe a text file or something, and try to import it into the same repo, with the same name.  The idea bieng that the new version should overwrite the old version.  But... does it?  To test. 
 ### Rename filesa nd folders within repos with different permissions.
 
+# Add files and folders
+## Create folders
+- create many folders to test screen scrolling
+## Create files
+- create many files to test screen scrolling
 
 ## Locking the Repositories 
 - to identify when they lock themselves up and when not? 
 - app in background - doesn't seem to lock the repos
+## Create many repositories one after another.  Note if they re all locked, or unlocked.  Then tap a lock button on one of them.  I did this and it seems that the app may crash when I did that, and also that the locked status has changed on all of them after that?  To tets properly. 
 
 ## Unlocking repositories
 ### Unlocking repositories, no biometrics are set up on device, generated password
