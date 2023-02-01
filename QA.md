@@ -106,6 +106,7 @@ https://github.com/equalitie/ouisync-app/issues/177
 - the evice 1 user can only share this repo as 'blind' with other devices. = OK
 ### Add a 'read' repository
 ### Add a 'write'repository
+### Try to import a previously received link from the repo that is now deleted.
 ## Backup use case
 ### Retrieve a blind repo from ouisync - Backup use case = OK
 - for this use case, the user needs to first generate a share token for the 'write' repo that they want to create a backup for.  They need to keep this share token, or link, safe, and the token is necessary for retrieving the back up. 
