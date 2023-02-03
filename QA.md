@@ -240,7 +240,7 @@ The 'open' lead to the Ouisync page, and the 'Copy' will copy a link which can b
 
 
 
-
+TO test moving files between repositories - need to share from one repo and iport into another.
 
 
 
