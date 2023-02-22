@@ -1,14 +1,11 @@
 QA Notes 6 January 2023, build 
 
-* install goes OK
-* Screen 1 - No repository found 
 
-![Screenshot_20230106_101023](https://user-images.githubusercontent.com/121942562/210969277-081fcae6-5273-4604-afb7-43d24dab0e6b.png)
-IN the above screen, the words uzed are: repository.  To me personally this is not very clear - what is a repsository within an app?  And on the second screen, the ones that opens when I tap on the 'Create Respository' button, I get 'this foder is empty'. 
+## Screen 1  splash/welcome screen to come 
+# USABILITY: Repository?  Or folder?
+Initially, user is told there are no repositories, but then also that this 'folder' is empty.  To see if the users understand that these two words refer to the same thing?
 
-# Repository
-
-The language used seems to be inconsistent.  Is folder the same as repository? Or is repository something that contains a lot of folders?  Either way, in my view it would be nice is the language used was consistent.  This means that is I tap the button to create new repository, then the next scren should tell me that the respository is empty and not that the folder is empty. That kind of thing. It's a small thing, but users may find it confusing if language not consistent.(app)
+It would be nice is the language used was consistent.  This means that is I tap the button to create new repository, then the next scren should tell me that the respository is empty and not that the folder is empty. That kind of thing. It's a small thing, but users may find it confusing if language not consistent.(app)
 
 * But as the first time user - I don't know why I should create a repo at all.  What is it for?  Why do I want one?  Or maybe I don't? What can I do with it that I cannot do without it? Some user onboarding here maybe, some i buttons that open the informaiton screen/dialogue? Also this is something to add to the future User Manual
 
