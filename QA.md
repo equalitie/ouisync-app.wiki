@@ -33,25 +33,11 @@ Do users understand what each permissions is for?
 ### SHARE BLIND REPOSITORY 
 If a user shares blind repository with another device, it means that that repo is not going to be accessible on that device - ie not read or written to.  The purpose of that would be to store confidential data on another machine.  
 But how to retrieve it? To retrieve it, the user has to generate the 'write' link for that repo and to keep it somewhere safe AS WELL AS sharing a blind token with another device.  If the user then deletes the repository that they shared blind on their device, they can 'reimport it' using the 'write' link that they kept somewhere safe.  The user can copy and paste the 'write link' and that will open their repository
-### NO CHANGING OR PERMISSION LEVELS AFTER SHARING
-If a user shares a rpeository with 'blind' permission levels, and then they want to give another device access to that blind repository, they need to generate 'read' or 'write' link and share that with the recipient.  However, currently, recipient has to first delete the existing 'blind' copy to be able to re-import the same repository with another permission level.
-  
+### NO CHANGING Of PERMISSION LEVELS AFTER SHARING
+If a user shares a repository with 'blind' permission levels, and then they want to give another device access to that blind repository, they need to generate 'read' or 'write' link and share that with the recipient.  However, currently, recipient has to first delete the existing 'blind' copy to be able to re-import the same repository with another permission level. 
+The recipient can forward the same token link to other /devices as well - somethign to bear in mind
 
-
-
-
-
-
-
-
-
-### Generated password without biometrics having been set up on device
-- The setting for 'generated password' is checked by default.
-- The user is reminded that they need to keep the password somewhere safe.
-- [FEATURE REQUEST] There is also the question of the user possibly mistaking the characters like capital i for small l, 0 and O, 
- discussed in the call today 18 Jan 2023, #175
-- [FEATURE REQUEST] 18 Jan 2023 And a field needs to be added for user to retype this generated password. Ticket #174?   
-- When the user wants to reopen a repo, they need to retype this generated password, which if they have not kept it somewhere safe they will not be able to do. Also, it is a long password, so the user may find it frustrating having to type such a long password.  still to be decided.
+### **To continue from here **
 ### No biometrics are set up on device and User sets password
 - User can switch the setting generate password OFF and then they can set their own passwords. 
 
