@@ -2,7 +2,7 @@ QA Notes 6 January 2023, build
 
 
 ## Screen 1  splash/welcome screen to come 
-# USABILITY: Repository?  Or folder?
+### USABILITY: Repository?  Or folder?
 Initially, user is told there are no repositories, but then also that this 'folder' is empty.  To see if the users understand that these two words refer to the same thing?
 
 It would be nice is the language used was consistent.  This means that is I tap the button to create new repository, then the next scren should tell me that the respository is empty and not that the folder is empty. That kind of thing. It's a small thing, but users may find it confusing if language not consistent.(app)
