@@ -7,42 +7,35 @@ Initially, user is told there are no repositories, but then also that this 'fold
 
 It would be nice is the language used was consistent.  This means that is I tap the button to create new repository, then the next scren should tell me that the respository is empty and not that the folder is empty. That kind of thing. It's a small thing, but users may find it confusing if language not consistent.(app)
 
-* But as the first time user - I don't know why I should create a repo at all.  What is it for?  Why do I want one?  Or maybe I don't? What can I do with it that I cannot do without it? Some user onboarding here maybe, some i buttons that open the informaiton screen/dialogue? Also this is something to add to the future User Manual
+### USABILITY: Onboarding
+Do users understand what the app does - after just viewing the onboarding screens? Do they understand what the screens are communicating?
 
-## Create Repository
-- The user first needs to tap on the top 'address bar'
+### USABILITY: Create a new repository
+Do users understand why they need to create a new repository and what is it for?   Some user onboarding here maybe, some i buttons that open the informaiton screen/dialogue? 
 
-![Screenshot 2023-01-13 at 11 06 48](https://user-images.githubusercontent.com/121942562/212293772-e71a4e1d-dd38-4a55-8e47-9aa90c9c86d9.png)
+### USABILITY: secure with a password/biometrics
 
-this might be a bit unintuitive, but that will might be subjective so usability tests will confirm or otherwise. 
-- Then User needs to tap on  + Create new repository button on this screen
 
-![Screenshot 2023-01-13 at 11 06 07](https://user-images.githubusercontent.com/121942562/212294024-64b66922-907e-4f5c-a8aa-1d49df316494.png)
 
-- The next step is to name the repository and create a password for it. 
+### USABILITY: Import an existing repo
 
-![Screenshot 2023-01-13 at 11 09 10](https://user-images.githubusercontent.com/121942562/212294298-5019f18f-6c12-4853-b1a5-a6f480937fef.png)
-_**To group all the password related issues here, from all screens**_
+Do users understand where they are importing the repo from?  ie do they understand that this means a repository on their freind's device for which they need to have a link/token?  Or repository on another device of their own, for which they can scan the QR code and import it that way?  (The can scan the QR code of their friend's repo as well, if the friend's device is at hand)
 
-### Create repo
-* User sets up and retypes password
-* user retypes the wrong password
-* password requirements?
-* user unlocks a locked own repository
+Do users udnerstand that they don't need to share the password with each other?  Each password locks a repository on own device,
 
-### Import an existing repo
+### USABILITY: Change password for own repo/imported repo from repo settings > security
+### USABILITY: add password to a repo later on
 
-* User sets up and retypes password
-* user retypes the wrong password
-* password requirements?
-* user unlocks a locked imported repository
-
-### Change password for own repo from repo settings > security
-### Change password for imported repo from repo settings > security
-### Perform actions after changing password - lock, unlock, share, delete repo, edit it, move it, 
-
-Then the same for generated password
-Then the same for combination of generated and user set up?
+### USABILITY: Share repository 
+Do users understand how to share a repository with another device?  
+### REPOSITORY PERMISSIONS
+Do users understand what each permissions is for? 
+### SHARE BLIND REPOSITORY 
+If a user shares blind repository with another device, it means that that repo is not going to be accessible on that device - ie not read or written to.  The purpose of that would be to store confidential data on another machine.  
+But how to retrieve it? To retrieve it, the user has to generate the 'write' link for that repo and to keep it somewhere safe AS WELL AS sharing a blind token with another device.  If the user then deletes the repository that they shared blind on their device, they can 'reimport it' using the 'write' link that they kept somewhere safe.  The user can copy and paste the 'write link' and that will open their repository
+### NO CHANGING OR PERMISSION LEVELS AFTER SHARING
+If a user shares a rpeository with 'blind' permission levels, and then they want to give another device access to that blind repository, they need to generate 'read' or 'write' link and share that with the recipient.  However, currently, recipient has to first delete the existing 'blind' copy to be able to re-import the same repository with another permission level.
+  
 
 
 
