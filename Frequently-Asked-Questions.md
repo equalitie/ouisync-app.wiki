@@ -14,7 +14,7 @@ When you open the **Ouisync app**, after the onboarding screens, you will see th
 
 To create a new _**repository**_, tap the  **+** button, (Insert the screenshot of the button) then select **"Create Repository"**. The app will ask you to add a local password -It is not mandatory and you can also add it later. 
 
-#### See [**_What is a 'local password'?_**](https://github.com/equalitie/ouisync-app/wiki/_new#what-is-a-local-password) to learn more about them.
+#### See [**_What is a 'local password'?_**](https://github.com/equalitie/ouisync-app/wiki/Frequently-Asked-Questions#what-is-a-local-password) to learn more about them.
 
 (insert the screenshot of the selection)
 
