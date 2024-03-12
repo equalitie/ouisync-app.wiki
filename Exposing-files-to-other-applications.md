@@ -12,7 +12,7 @@ One suggestion was to use [UIActivityItemProvider](https://developer.apple.com/d
 
 There is a Nextcloud iOS app that [uses the NSFileProviderExtension](https://github.com/nextcloud/ios/blob/master/File%20Provider%20Extension/FileProviderExtension.swift).
 
-In [this video 1m:12s](https://developer.apple.com/videos/play/wwdc2021/10182/) they mention apple is deprecating FUSE.
+In [this video 1m:12s](https://developer.apple.com/videos/play/wwdc2021/10182/) they mention apple is ~~deprecating FUSE~~ deprecating kernel extensions which are needed for the existing fuse implementations (however, [this project](https://github.com/macos-fuse-t/fuse-t) works around that by providing a fuse-to-nfs layer, an idea possibly worth exploring further).
 
 # Windows
 
