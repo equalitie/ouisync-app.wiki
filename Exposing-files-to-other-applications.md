@@ -14,6 +14,8 @@ There is a Nextcloud iOS app that [uses the NSFileProviderExtension](https://git
 
 In [this video 1m:12s](https://developer.apple.com/videos/play/wwdc2021/10182/) they mention apple is ~~deprecating FUSE~~ deprecating kernel extensions which are needed for the existing fuse implementations (however, [this project](https://github.com/macos-fuse-t/fuse-t) works around that by providing a fuse-to-nfs layer, an idea possibly worth exploring further).
 
+There is also [Finder Sync](https://developer.apple.com/documentation/findersync) but that's only for macOS.
+
 # Windows
 
 [Shell Namespace Extensions](https://learn.microsoft.com/en-us/windows/win32/shell/nse-works?redirectedfrom=MSDN) look interesting.
