@@ -16,6 +16,8 @@ In [this video 1m:12s](https://developer.apple.com/videos/play/wwdc2021/10182/) 
 
 There is also [Finder Sync](https://developer.apple.com/documentation/findersync) but that's only for macOS.
 
+There is an example of the [replicated file provider extension from Apple](https://developer.apple.com/documentation/fileprovider/replicated_file_provider_extension/synchronizing_files_using_file_provider_extensions).
+
 # Windows
 
 [Shell Namespace Extensions](https://learn.microsoft.com/en-us/windows/win32/shell/nse-works?redirectedfrom=MSDN) look interesting.
