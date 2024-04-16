@@ -5,8 +5,9 @@ Next we expose the different locations, in each platform, used for the different
 
 # Configuration files
 
-| Android | `/data/user/0/org.equalitie.ouisync/files/configs` |
+| Platform | Path |
 |:--------|:--------------------------------------------------------------------|
+| Android | `/data/user/0/org.equalitie.ouisync/files/configs` |
 | iOS     | `/var/mobile/Containers/Data/Application/<SANDBOX_HASH>/Library/Application Support/configs` |
 | Windows | `C:\Users\<USER>\AppData\Roaming\org.equalitie\ouisync_app\configs` |
 | Linux   | `/home/<USER>/.local/share/org.equalitie.ouisync/configs`|
@@ -15,8 +16,9 @@ Next we expose the different locations, in each platform, used for the different
 
 # Application logs
 
+| Platform | Path |
+|:--------|:--------------------------------------------------------------------|
 | Android | `/data/user/0/org.equalitie.ouisync/files/logs` |
-|:--------|:-----------------------------------------------------------------------------|
 | iOS     | `/var/mobile/Containers/Data/Application/<SANDBOX_HASH>/Library/Application Support/logs` |
 | Windows | `C:\Users\<USER>\AppData\Roaming\org.equalitie\ouisync_app\logs\` |
 | Linux   | `/home/<USER>/.local/share/org.equalitie.ouisync/logs`|
@@ -25,8 +27,9 @@ Next we expose the different locations, in each platform, used for the different
 
 # Repositories database
 
-| Android | `/storage/emulated/0/Android/data/org.equalitie.ouisync/files` |
+| Platform | Path |
 |:--------|:--------------------------------------------------------------------|
+| Android | `/storage/emulated/0/Android/data/org.equalitie.ouisync/files` |
 | iOS     | `/var/mobile/Containers/Data/Application/<SANDBOX_HASH>/Documents/ouisync` |
 | Windows | `C:\Users\<USER>\Documents\Ouisync\` |
 | Linux   | `/home/<USER>/ouisync`|
@@ -35,8 +38,9 @@ Next we expose the different locations, in each platform, used for the different
 
 # Downloaded files
 
-| Android | `/storage/emulated/0/Download/Ouisync` * |
+| Platform | Path |
 |:--------|:--------------------------------------------------------------------|
+| Android | `/storage/emulated/0/Download/Ouisync` * |
 | iOS     | |
 | Windows | `C:\Users\<USER>\Downloads` ** |
 | Linux   | `/home/<USER>/Downloads` ** |
