@@ -5,36 +5,44 @@ Next we expose the different locations, in each platform, used for the different
 
 # Configuration files
 
-### Android
-`/data/user/0/org.equalitie.ouisync/files/configs`
+| Android | `/data/user/0/org.equalitie.ouisync/files/configs`                  |
+|:--------|:--------------------------------------------------------------------|
+| iOS     |                                                                     |
+| Windows | `C:\Users\<USER>\AppData\Roaming\org.equalitie\ouisync_app\configs` |
+| Linux   |                                                                     |
+| macOS   |                                                                     |
 
-### Windows
-`C:\Users\<USER>\AppData\Roaming\org.equalitie\ouisync_app\configs`
 
 # Application logs
 
-### Android
-`/data/user/0/org.equalitie.ouisync/files/logs/ouidync.log`
+| Android | `/data/user/0/org.equalitie.ouisync/files/logs/ouidync.log`                  |
+|:--------|:-----------------------------------------------------------------------------|
+| iOS     |                                                                              |
+| Windows | `C:\Users\<USER>\AppData\Roaming\org.equalitie\ouisync_app\logs\ouisync.log` |
+| Linux   |                                                                              |
+| macOS   |                                                                              |
 
-### Windows
-`C:\Users\<USER>\AppData\Roaming\org.equalitie\ouisync_app\logs\ouisync.log`
 
 # Repositories database
 
-### Android
-`/storage/emulated/0/Android/data/org.equalitie.ouisync/files`
+| Android | `/storage/emulated/0/Android/data/org.equalitie.ouisync/files`      |
+|:--------|:--------------------------------------------------------------------|
+| iOS     |                                                                     |
+| Windows | `C:\Users\<USER>\Documents\Ouisync\`                                |
+| Linux   |                                                                     |
+| macOS   |                                                                     |
 
-### Windows
-`C:\Users\<USER>\Documents\Ouisync\`
 
 # Downloaded files
 
-### Android
-`/storage/emulated/0/Download/Ouisync`*
+| Android | `/storage/emulated/0/Download/Ouisync` *                            |
+|:--------|:--------------------------------------------------------------------|
+| iOS     |                                                                     |
+| Windows | `C:\Users\<USER>\Downloads` **                                      |
+| Linux   |                                                                     |
+| macOS   |                                                                     |
+
 
 \* The file is downloaded to this location by default.
-
-### Windows
-`C:\Users\<USER>\Downloads`**
 
 ** This is the default location used to open the File Explorer dialog. The user can select the final location as desired.
