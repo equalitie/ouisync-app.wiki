@@ -5,42 +5,42 @@ Next we expose the different locations, in each platform, used for the different
 
 # Configuration files
 
-| Android | `/data/user/0/org.equalitie.ouisync/files/configs`                  |
+| Android | `/data/user/0/org.equalitie.ouisync/files/configs` |
 |:--------|:--------------------------------------------------------------------|
-| iOS     |                                                                     |
+| iOS     | `/var/mobile/Containers/Data/Application/<SANDBOX_HASH>/Library/Application Support/configs` |
 | Windows | `C:\Users\<USER>\AppData\Roaming\org.equalitie\ouisync_app\configs` |
-| Linux   |                                                                     |
-| macOS   |                                                                     |
+| Linux   | `/home/<USER>/.local/share/org.equalitie.ouisync/configs`|
+| macOS   | |
 
 
 # Application logs
 
-| Android | `/data/user/0/org.equalitie.ouisync/files/logs/ouidync.log`                  |
+| Android | `/data/user/0/org.equalitie.ouisync/files/logs` |
 |:--------|:-----------------------------------------------------------------------------|
-| iOS     |                                                                              |
-| Windows | `C:\Users\<USER>\AppData\Roaming\org.equalitie\ouisync_app\logs\ouisync.log` |
-| Linux   |                                                                              |
-| macOS   |                                                                              |
+| iOS     | `/var/mobile/Containers/Data/Application/<SANDBOX_HASH>/Library/Application Support/logs` |
+| Windows | `C:\Users\<USER>\AppData\Roaming\org.equalitie\ouisync_app\logs\` |
+| Linux   | `/home/<USER>/.local/share/org.equalitie.ouisync/logs`|
+| macOS   | |
 
 
 # Repositories database
 
-| Android | `/storage/emulated/0/Android/data/org.equalitie.ouisync/files`      |
+| Android | `/storage/emulated/0/Android/data/org.equalitie.ouisync/files` |
 |:--------|:--------------------------------------------------------------------|
-| iOS     |                                                                     |
-| Windows | `C:\Users\<USER>\Documents\Ouisync\`                                |
-| Linux   |                                                                     |
-| macOS   |                                                                     |
+| iOS     | `/var/mobile/Containers/Data/Application/<SANDBOX_HASH>/Documents/ouisync` |
+| Windows | `C:\Users\<USER>\Documents\Ouisync\` |
+| Linux   | `/home/<USER>/ouisync`|
+| macOS   | |
 
 
 # Downloaded files
 
-| Android | `/storage/emulated/0/Download/Ouisync` *                            |
+| Android | `/storage/emulated/0/Download/Ouisync` * |
 |:--------|:--------------------------------------------------------------------|
-| iOS     |                                                                     |
-| Windows | `C:\Users\<USER>\Downloads` **                                      |
-| Linux   |                                                                     |
-| macOS   |                                                                     |
+| iOS     | |
+| Windows | `C:\Users\<USER>\Downloads` ** |
+| Linux   | `/home/<USER>/Downloads` ** |
+| macOS   | |
 
 
 \* The file is downloaded to this location by default.
