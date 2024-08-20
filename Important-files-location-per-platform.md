@@ -32,7 +32,7 @@ Next we expose the different locations, in each platform, used for the different
 | Android | `/storage/emulated/0/Android/data/org.equalitie.ouisync/files` |
 | iOS     | `/var/mobile/Containers/Data/Application/<SANDBOX_HASH>/Documents/ouisync` |
 | Windows | `C:\Users\<USER>\Documents\Ouisync\` |
-| Linux   | `/home/<USER>/ouisync`|
+| Linux   | `/home/<USER>/.local/share/org.equalitie.ouisync/repositories`|
 | macOS   | |
 
 
